@@ -337,3 +337,4 @@ pm2 logs clinic-backend --lines 50
 ------------------------------------------------------------------------
 
 This guide uses Ubuntu, WSL, React/Vite, Express, Nginx and PM2 as a practical example. Replace placeholders and adapt routes, environment variables and entry points to your application. Commands are illustrative and have not been executed on your server. Pricing and account eligibility should be checked directly with AWS.
+
