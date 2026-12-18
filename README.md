@@ -33,7 +33,7 @@ The goal is not just to learn DevOps tools, but to understand **why, when, and h
 | 03 | 💻 Shell Scripting | ⏳ Planned |
 | 04 | 🐳 Docker & Containers | ⏳ Planned |
 | 05 | 🔄 CI/CD Pipelines | ⏳ Planned |
-| 06 | ☁️ AWS Cloud | ⏳ Planned |
+| 06 | ☁️ AWS Cloud | 🟡 In Progress  |
 | 07 | ☸️ Kubernetes | ⏳ Planned |
 | 08 | 🏗️ Terraform | ⏳ Planned |
 | 09 | 📊 Monitoring & Logging | ⏳ Planned |
