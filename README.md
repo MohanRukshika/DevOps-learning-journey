@@ -31,8 +31,8 @@ The goal is not just to learn DevOps tools, but to understand **why, when, and h
 | 01 | 🐧 Linux Fundamentals | 🟡 In Progress |
 | 02 | 🌿 Git & GitHub | 🟡 In Progress |
 | 03 | 💻 Shell Scripting | ⏳ Planned |
-| 04 | 🐳 Docker & Containers | ⏳ Planned |
-| 05 | 🔄 CI/CD Pipelines | ⏳ Planned |
+| 04 | 🐳 Docker & Containers | 🟡 In Progress |
+| 05 | 🔄 CI/CD Pipelines | 🟡 In Progress |
 | 06 | ☁️ AWS Cloud | 🟡 In Progress  |
 | 07 | ☸️ Kubernetes | ⏳ Planned |
 | 08 | 🏗️ Terraform | ⏳ Planned |
